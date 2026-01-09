@@ -9,6 +9,7 @@ import argparse
 import uuid
 
 import gym
+import gym_donkeycar
 from stable_baselines3 import PPO
 
 if __name__ == "__main__":
@@ -38,7 +39,7 @@ if __name__ == "__main__":
     parser.add_argument("--test", action="store_true", help="load the trained model and play")
     parser.add_argument("--multi", action="store_true", help="start multiple sims at once")
     parser.add_argument(
-        "--env_name", type=str, default="donkey-warehouse-v0", help="name of donkey sim environment", choices=env_list
+        "--env_name", type=str, default="donkey-waveshare-v0", help="name of donkey sim environment", choices=env_list
     )
 
     args = parser.parse_args()
