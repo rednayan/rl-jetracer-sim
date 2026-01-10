@@ -64,7 +64,7 @@ def setup_logging(log_dir):
 class DataCollector:
     """Collects image data from DonkeySim."""
     
-    def __init__(self, save_dir, image_size=(80, 160)):
+    def __init__(self, save_dir, image_size=(120, 160)):
         self.save_dir = save_dir
         self.image_size = image_size
         self.images_dir = os.path.join(save_dir, 'images')
@@ -677,7 +677,7 @@ def main():
     parser.add_argument("--mode", type=str, default="auto_pid", 
                        choices=['random', 'smooth_random', 'forward', 'manual', 'auto_pid', 'auto_pid_aggressive'],
                        help="Action generation mode (default: auto_pid)")
-    parser.add_argument("--image_size", type=int, nargs=2, default=[80, 160],
+    parser.add_argument("--image_size", type=int, nargs=2, default=[120, 160],
                        help="Image size (height width)")
     parser.add_argument("--env_name", type=str, default="donkey-waveshare-v0",
                        help="Environment name")
